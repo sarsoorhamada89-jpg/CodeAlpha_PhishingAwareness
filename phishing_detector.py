@@ -1,4 +1,4 @@
-import urllib.parse
+،import urllib.parse
 
 def check_phishing(url):
     print(f"\n[!] Analyzing URL: {url}")
@@ -33,18 +33,15 @@ def check_phishing(url):
     else:
         return "[STATUS] ✅ Low Risk: URL seems clear based on basic checks."
 
-def main():
-    print("=== CodeAlpha Phishing URL Detector ===")
-    test_urls = [
-        "https://www.paypal.com",
-        "http://secure-login-paypal.com",
-        "https://faceb00k.com/login",
-        "http://my-netflix-update.net"
-    ]
-    for url in test_urls:
-        result = check_phishing(url)
-        print(result)
-        print("-" * 40)
-
-if name == "main":
-    main()
+# تشغيل الفحص مباشرة بدون شروط معقدة
+print("=== CodeAlpha Phishing URL Detector ===")
+test_urls = [
+    "https://www.paypal.com",
+    "http://secure-login-paypal.com",
+    "https://faceb00k.com/login",
+    "http://my-netflix-update.net"
+]
+for url in test_urls:
+    result = check_phishing(url)
+    print(result)
+    print("-" * 40)
